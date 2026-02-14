@@ -1,7 +1,7 @@
 // ==========================       
 // 1. Intro Screen
 // ==========================
-export const firstHeading = `Hey Cutiepie`
+export const firstHeading = `Hey Riya!!`
 // Main heading text - Change this text as you like 
 
 export const firstSubtext = `This Valentine, I made a little something special for you.`
